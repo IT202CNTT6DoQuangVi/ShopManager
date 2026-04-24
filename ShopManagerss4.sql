@@ -20,7 +20,7 @@ CONSTRAINT FOREIGN KEY(category_id) REFERENCES Categories(category_id)
 );
 
 INSERT INTO Categories
-VALUE(1,'Điện tử'),(2,'Thời trang');
+VALUES (1,'Điện tử'),(2,'Thời trang');
 
 
 INSERT INTO Products(product_name,price,stock,category_id)
